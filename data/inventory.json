@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Mouse",
+    "sku": "MS-001",
+    "price": 25.99,
+    "quantity": 15,
+    "description": "2.4GHz Wireless Optical Mouse"
+  },
+  {
+    "id": "2",
+    "name": "Mechanical Keyboard",
+    "sku": "KB-002",
+    "price": 89.5,
+    "quantity": 3,
+    "description": "RGB Backlit with Blue Switches"
+  }
+]

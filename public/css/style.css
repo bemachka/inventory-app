@@ -1,0 +1,16 @@
+/* Add smooth transitions for table row hovering */
+.table-hover tbody tr {
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Ensure the modal headers look clean and modern */
+.modal-header {
+    border-bottom: 2px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+/* Custom spacing for alert messages fixed at the top-right if needed */
+#alertContainer {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
